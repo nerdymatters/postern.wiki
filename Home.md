@@ -10,6 +10,16 @@ A September 22 conversation brought two more candidates into view, **Posternify*
 
 The founder later returned to the brainstorm to report that the app was running at **postern.fyi** and needed a logo. The team chose concept 04, *poster·n*. In the lowercase wordmark, the final **n** forms an arch around a small green door. The designer tried drawing it ajar, but the detail disappeared at icon size. The closed door survived, and the smallest favicon used the arch alone.
 
+## Logo and icon design
+
+<a href="https://github.com/nerdymatters/postern"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nerdymatters/postern/8cde01b8b966281460f6fdc2c7784674190ebc6c/docs/brand/logo/wordmark/postern-wordmark-white.svg"><img src="https://raw.githubusercontent.com/nerdymatters/postern/8cde01b8b966281460f6fdc2c7784674190ebc6c/docs/brand/logo/wordmark/postern-wordmark.svg" alt="Postern wordmark with a green door inside the final n" width="181"></picture></a>
+
+| App icon | 32-pixel favicon | 16-pixel favicon |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/nerdymatters/postern/8cde01b8b966281460f6fdc2c7784674190ebc6c/docs/brand/logo/icon/postern-icon-1024.png" alt="Postern app icon" width="72"> | <img src="https://raw.githubusercontent.com/nerdymatters/postern/8cde01b8b966281460f6fdc2c7784674190ebc6c/docs/brand/logo/favicon/favicon-32.png" alt="32-pixel arch with a door" width="32"> | <img src="https://raw.githubusercontent.com/nerdymatters/postern/8cde01b8b966281460f6fdc2c7784674190ebc6c/docs/brand/logo/favicon/favicon-16.png" alt="16-pixel arch alone" width="16"> |
+
+The arch also appears in the sign-out door, the camera and the selfie frame. The interface icons take their color from the surrounding text. [Explore the logo kit and interface icons](https://github.com/nerdymatters/postern/tree/main/docs/brand/logo) · [Brand use policy](https://github.com/nerdymatters/postern/blob/main/docs/brand/LICENSE-brand.txt)
+
 ## The first reading room
 
 The September 19, 2026 design already called the product Postern. An administrator would post a PDF or photos. Someone on the roster could sign in on a phone and see pages stamped with their email and the time. If a screenshot traveled, the stamp would travel with it. The original stayed in the publisher’s keeping. An administrator could see which accounts had opened the bulletin. Whether someone understood it was a different question, one the later training quizzes would help answer.
