@@ -4,7 +4,11 @@ Postern began with a question a restaurant operator could ask after posting a ne
 
 ## Where the name came from
 
-The founder remembers asking ChatGPT for help naming the project. The original brainstorm has yet to turn up, but the next conversation survives. On September 18 the founder put two names to Claude: “Postern or Atrium? Which one is cooler?” Claude chose **Postern**. An atrium suggested an open gathering place. A postern, the small secondary gate in a fortified wall, gave a private entrance a name and a story. Claude thought people might need help pronouncing it, but found the image a good fit for controlling access. The exchange records a choice between two candidates. Who first suggested each word is still an open question.
+The founder asked Claude for a catchy name for an internal bulletin board where staff could share confidential documents. Claude suggested **Postern** for the small side gate in a fortress and **Atrium** for a building’s shared gathering space. Both made its shortlist. On September 18 the founder put the two head to head. Claude picked Postern. The founder also remembers brainstorming with ChatGPT. That exchange is still missing, so the earliest mention across the two services remains uncertain.
+
+A September 22 conversation brought two more candidates into view, **Posternify** and **Posternly**. Once the founder described the corporate bulletin board, Claude pointed out the word *poster* inside *Postern*. The name could evoke both the notices on the wall and the gate staff passed through to see them. When the founder asked about the domain, Claude favored **postern.fyi** over **postern.cc** because “for your information” was what the board was for.
+
+The founder later returned to the brainstorm to report that the app was running at **postern.fyi** and needed a logo. The team chose concept 04, *poster·n*. In the lowercase wordmark, the final **n** forms an arch around a small green door. The designer tried drawing it ajar, but the detail disappeared at icon size. The closed door survived, and the smallest favicon used the arch alone.
 
 ## The first reading room
 
