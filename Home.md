@@ -4,7 +4,7 @@ Postern began with a question a restaurant operator could ask after posting a ne
 
 ## Where the name came from
 
-The founder asked Claude for a catchy name for an internal bulletin board where staff could share confidential documents. Claude suggested **Postern** for the small side gate in a fortress and **Atrium** for a building’s shared gathering space. Both made its shortlist. On September 18 the founder put the two head to head. Claude picked Postern. The founder also remembers brainstorming with ChatGPT. That exchange is still missing, so the earliest mention across the two services remains uncertain.
+The founder asked Claude for a catchy name for an internal bulletin board where staff could share confidential documents. Claude suggested **Postern** for the small side gate in a fortress and **Atrium** for a building’s shared gathering space. Both made its shortlist. On September 18 the founder put the two head to head. Claude picked Postern.
 
 A September 22 conversation brought two more candidates into view, **Posternify** and **Posternly**. Once the founder described the corporate bulletin board, Claude pointed out the word *poster* inside *Postern*. The name could evoke both the notices on the wall and the gate staff passed through to see them. When the founder asked about the domain, Claude favored **postern.fyi** over **postern.cc** because “for your information” was what the board was for.
 
